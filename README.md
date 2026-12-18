@@ -1,101 +1,53 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=800&color=2E9EF7&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Gustavo;18+anos+%7C+Ensino+M%C3%A9dio;Futuro+Dev+Backend+%2F+Web" alt="Typing SVG" />
+# GUSTAVO ANTERO
 
-<br>
+**Desenvolvedor web em formação · 18 anos**
 
-<img src="https://img.shields.io/badge/Futuro%20Desenvolvedor%20Backend-1a1a2e?style=flat-square&color=2E9EF7&labelColor=161b22" />
-
-</div>
-
-Me chamo Gustavo Antero, tenho 18 anos e sou natural do Rio Grande do Sul. Concluí o ensino fundamental no Marista e estou terminando o ensino médio no Adventista de Viamão. Após a formatura, vou cursar Análise e Desenvolvimento de Sistemas na PUCRS. Curto tecnologia e estou construindo conhecimento em backend por conta própria, testando projeto atrás de projeto.
-
-<div align="center">
-
-<a href="https://github.com/Gustavo-Antero" target="_blank"><img src="https://img.shields.io/badge/-Siga%20me-24292e?style=for-the-badge&logo=github&logoColor=white" /></a>
-<img src="https://img.shields.io/github/followers/Gustavo-Antero?label=Seguidores&style=for-the-badge&color=1DA1F2&labelColor=000000" />
-<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/Gustavo-Antero&label=Reposit%C3%B3rios&query=%24.public_repos&color=success&style=for-the-badge" />
-<img src="github-readme-stats-eight-eta-60.vercel.app&hide=commits,prs,issues,contribs&hide_title=true&hide_rank=true&show_icons=true&theme=tokyonight&hide_border=true" height="34" />
+`TECNOLOGIA` / `DESENVOLVIMENTO` / `CRIAÇÃO`
 
 </div>
 
 ---
 
-### `> whoami`
+## Sobre mim
 
-```bash
-$ cat gustavo.json
-```
-```json
-{
-  "nome": "Gustavo",
-  "idade": 18,
-  "status": "Concluindo o Ensino Médio",
-  "localizacao": "Rio Grande do Sul, Brasil",
-  "foco_atual": ["Desenvolvimento Web", "Backend"],
-  "modo": "aprendendo todo dia",
-  "café": true
-}
-```
+Sou apaixonado por tecnologia, principalmente por desenvolvimento de software. Tenho interesse em desenvolvimento web, inteligência artificial e informática. Também curto edição e criação de conteúdo.
+
+Gosto de aprender construindo projetos e explorando novas ferramentas.
 
 ---
 
-### `> stack`
+## Tecnologias
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=js,py,java,html,css,nodejs,mysql,git,vscode&theme=dark" />
-
-</div>
-
----
-
-### `> sobre mim`
-
-```
-🎓 Terminando o Ensino Médio e me preparando pra faculdade / mercado de trabalho
-
-💻 Estudando desenvolvimento web com foco em backend
-
-🔧 Explorando JavaScript, Python, Java e construção de APIs
-
-🚀 Aprendendo na prática, testando projeto atrás de projeto
-```
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-111111?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-111111?style=flat-square&logo=css3&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=white)
 
 ---
 
-### `> atividade`
+## Projetos
 
-<div align="center">
+### [Formato de Imagem](https://github.com/Gustavo-Antero/formato-de-imagem)
 
-<img src="https://github-readme-stats.vercel.app/api?username=Gustavo-Antero&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-<img src="https://streak-stats.demolab.com?user=Gustavo-Antero&theme=tokyonight&hide_border=true" height="165" />
+Extensão do Chrome para baixar imagens em PNG, JPG, WEBP ou no formato original, pelo popup ou pelo botão direito. Funciona também em sites que bloqueiam o menu ou escondem a imagem, como o TikTok.
 
-<br>
+`EXTENSÃO CHROME` `IMAGENS`
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavo-Antero&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+### [Não Seguidores](https://github.com/Gustavo-Antero/nao-seguidores)
 
-</div>
+Extensão do Chrome que mostra quem você segue no Instagram e não segue você de volta. Abre em uma aba própria e roda inteiramente no navegador, sem enviar dados a servidores externos.
 
----
-
-### `> conecte-se`
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/gustavo-antero-a15338345/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="mailto:gustavoanterocrespo@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-<a href="https://github.com/Gustavo-Antero" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"></a>
-<a href="https://www.instagram.com/gsxzs2" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-
-</div>
+`EXTENSÃO CHROME` `INSTAGRAM` `PRIVACIDADE`
 
 ---
 
-<div align="center">
+## Contato
 
-*"Todo dev sênior já foi um dev que não sabia nem o que era um `console.log`."*
-
-<img src="https://komarev.com/ghpvc/?username=Gustavo-Antero&color=blueviolet&style=flat" alt="visitor badge"/>
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-antero-a15338345/)
+[![Instagram](https://img.shields.io/badge/Instagram-111111?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/gsxzs2/)
+[![E-mail](https://img.shields.io/badge/E--mail-111111?style=flat-square&logo=gmail&logoColor=white)](mailto:gustavoanterocrespo@gmail.com)
